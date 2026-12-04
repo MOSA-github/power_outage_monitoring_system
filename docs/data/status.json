@@ -2,8 +2,8 @@
   "schema_version": 1,
   "mode": "dummy",
   "interval_minutes": 5,
-  "generated_at": "2026-12-05T07:27:38+09:00",
-  "next_update_at": "2026-12-05T07:32:38+09:00",
+  "generated_at": "2026-12-05T07:33:42+09:00",
+  "next_update_at": "2026-12-05T07:38:42+09:00",
   "state": "ready",
   "device_count": 2,
   "devices": [
